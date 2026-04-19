@@ -14,7 +14,7 @@ function Country(title,capital,population,area){
 function showProperties(obj){
     for(let property in obj){
         if(typeof obj[property] !== "function"){
-            console.log(property);
+            console.log(`${property}:${obj[property]}`);
         }
     }
 }
